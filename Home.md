@@ -1,4 +1,3 @@
-# Home
 ## User guide
 
 A quick start guide is included in the repository's [`README.md`](https://github.com/imr-framework/minTE/blob/main/README.md).
