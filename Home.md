@@ -1,6 +1,6 @@
 ## User guide
 
-A quick start guide is included in the repository's [`README.md`](https://github.com/imr-framework/minTE/blob/main/README.md).
+A quick start guide is included in [`README.md`](https://github.com/imr-framework/minTE/blob/main/README.md).
 
 Click on each sequence on the right tab for an explanation of the PyPulseq implementation. 
 * 2D UTE: RF-spoiled partially rewound GRE with 2D radial spokes and slice selection  
